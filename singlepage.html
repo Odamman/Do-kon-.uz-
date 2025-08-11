@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mahsulot Tafsiloti</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body onload="loadSPAProduct(); checkUser();" data-aos-easing="ease-in-out" data-aos-duration="1000" data-aos-delay="0">
+
+  <nav class="navbar" data-aos="fade-down">
+    <div class="container">
+<a href="#" class="logo" onclick="location.reload();">
+  <img src="logo.png" alt="Logo" class="logo-img" />
+  <span>Do‘kon.uz</span>
+</a>
+<button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <!-- <li><a href="register.html" id="registerLink">Ro‘yxatdan o‘tish</a></li> -->
+        <li><a href="order.html" id="orderLink" style="display:none;">Buyurtma</a></li>
+        <li><a href="#" onclick="logout()" id="logoutLink" style="display:none;">Chiqish</a></li>
+<li><button onclick="toggleDarkMode()" class="dark-btn">🌙</button></li>
+
+      </ul>
+    </div>
+  </nav>
+
+  <section class="product-detail-section">
+    <div class="container">
+      <div id="spa-product" data-aos="fade-up"></div>
+    </div>
+  </section>
+
+<footer data-aos="fade-up" data-aos-offset="200" class="footer">
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="logo.png" alt="Do‘kon.uz Logo" />
+      <span>Do‘kon.uz</span>
+    </div>
+    <h1 class="footer-text">© 2025 Do‘kon.uz | Azizjon tomonidan ishlab chiqilgan | Barcha huquqlar himoyalangan.</h1>
+  </div>
+</footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+<script>
+  function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+    localStorage.setItem("dark-mode", document.body.classList.contains("dark-mode"));
+  }
+
+  // Sahifa yuklanganda tekshir
+  window.addEventListener("DOMContentLoaded", () => {
+    if (localStorage.getItem("dark-mode") === "true") {
+      document.body.classList.add("dark-mode");
+    }
+  });
+</script>
+
+  <script src="db.js"></script>
+  <script src="singlepage.js"></script>
+  
+</body>
+</html>
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ro‘yxatdan o‘tish</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body onload="checkUser()" data-aos-easing="ease-in-out" data-aos-duration="1000" data-aos-delay="0">
+
+  <nav class="navbar" data-aos="fade-down">
+    <div class="container">
+      <a href="#" class="logo" onclick="location.reload();">
+        <img src="logo.png" alt="Logo" class="logo-img" />
+        <span>Do‘kon.uz</span>
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><button onclick="toggleDarkMode()" class="dark-btn">🌙</button></li>
+
+      </ul>
+    </div>
+  </nav>
+
+  <section class="register">
+    <div class="container">
+      <div class="form-container" data-aos="zoom-in">
+        <h2>Ro‘yxatdan o‘tish</h2>
+        <input type="text" id="register-username" placeholder="Foydalanuvchi nomi">
+        <input type="password" id="register-password" placeholder="Parol">
+        <button onclick="register()">Ro‘yxatdan o‘tish</button>
+        <p id="register-msg"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer data-aos="fade-up" data-aos-offset="200" class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <img src="logo.png" alt="Do‘kon.uz Logo" />
+        <span>Do‘kon.uz</span>
+      </div>
+      <h1 class="footer-text">© 2025 Do‘kon.uz | Azizjon tomonidan ishlab chiqilgan | Barcha huquqlar himoyalangan.</h1>
+    </div>
+  </footer>>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+      localStorage.setItem("dark-mode", document.body.classList.contains("dark-mode"));
+    }
+
+    // Sahifa yuklanganda tekshir
+    window.addEventListener("DOMContentLoaded", () => {
+      if (localStorage.getItem("dark-mode") === "true") {
+        document.body.classList.add("dark-mode");
+      }
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,961 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+  background-image: url("./13346238_5197214.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body.dark-mode {
+  background-image: url("./13398994_5233289.jpg");
+  /* Dark versiya */
+}
+
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #4f46e5, #3b82f6);
+  padding: 1rem 0;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #d1d5db;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #ff4d4d, #6600cc);
+  /* Qizil bilan binafsha */
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Product section */
+.section-title {
+  font-size: 1.6rem;
+  margin: 2rem 0 1rem;
+  text-align: center;
+  color: #4f46e5;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 0 1rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  height: 380px;
+  display: flex;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 0.7rem 0 0.3rem;
+}
+
+.card p {
+  color: #4b5563;
+  margin-bottom: 0.8rem;
+}
+
+.card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* About Section */
+.about {
+  padding: 4rem 1rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  /* Yengil shaffof oq fon */
+  backdrop-filter: blur(4px);
+  /* Yumshoqlik effekti */
+  text-align: center;
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.about h2 {
+  font-size: 2.2rem;
+  color: #1e3a8a;
+  margin-bottom: 1.2rem;
+}
+
+.about p {
+  font-size: 1.2rem;
+  color: #334155;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  margin: 1rem auto;
+}
+
+/* Contact */
+.contact {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.contact-info p {
+  margin: 0.3rem 0;
+  color: #4b5563;
+}
+
+.contact form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact form input,
+.contact form textarea {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact form button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.contact form button:hover {
+  background: #4338ca;
+}
+
+/* Registration and Order Form */
+.form-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 5rem auto;
+  padding: 3rem;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.form-container h2 {
+  margin-bottom: 1rem;
+  color: #1e3a8a;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.6rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(to right, #4f46e5, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container button:hover {
+  background: linear-gradient(to right, #4338ca, #2563eb);
+}
+
+/* Mahsulot tafsiloti (singlepage.html uchun) */
+.product-detail-section {
+  padding: 4rem 1rem;
+}
+
+.product-full {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.product-full img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.product-full .info {
+  flex: 1;
+}
+
+.product-full .info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1e3a8a;
+}
+
+.product-full .info p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+  color: #fff;
+  padding: 2rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 -4px 15px rgba(24, 40, 72, 0.5);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.footer-text {
+  flex: 1 1 300px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* Elementlarni ikki chekka joylashtiradi */
+  gap: 0.75rem;
+  padding: 0 1rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  /* Tekshir: footer-textni o‘ngga joylash uchun qo‘shimcha usul kerak emas, justify-content tufayli u o‘ngga ketadi */
+}
+
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+}
+
+
+
+
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .social-icons a {
+    margin-left: 0.5rem;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .product-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 25px;
+  background: #4f46e5;
+  color: white;
+  font-size: 1.5rem;
+  padding: 12px 16px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: none;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.back-to-top:hover {
+  background: #3b82f6;
+  transform: scale(1.1);
+}
+
+
+/* Dark Mode Toggle */
+.dark-toggle {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.dark-toggle:hover {
+  color: #d1d5db;
+}
+
+/* Dark Mode Style */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+  background: #1e1e1e;
+}
+
+.dark-mode .card {
+  background: #2c2c2c;
+  color: white;
+}
+
+
+.dark-mode .logo,
+.dark-mode .nav-links a {
+  color: #e0e0e0;
+}
+
+.dark-mode footer {
+  background: #111;
+  color: #bbb;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.dark-mode button {
+  background-color: #333;
+  color: #fff;
+}
+
+/* About & Testimonials - Dark Mode */
+.dark-mode .about {
+  background: #1f1f1f;
+  border-color: #333;
+}
+
+.dark-mode .about h2,
+.dark-mode .about p {
+  color: #f3f3f3;
+}
+
+.dark-mode .testimonials {
+  background: #1f1f1f;
+}
+
+.dark-mode .testimonials h2 {
+  color: #f3f3f3;
+}
+
+.dark-mode .testimonial-card {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: #ddd;
+}
+
+.dark-mode .hero {
+  background: linear-gradient(to right, #b92b27, #1565C0);
+  /* qizil + moviy */
+  color: #fff;
+}
+
+.dark-mode .hero::after {
+  display: none;
+}
+
+.dark-mode .hero h1,
+.dark-mode .hero p {
+  color: #fff;
+}
+
+
+.feedback-contact {
+  padding: 4rem 1rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  /* Yengil oq fon */
+  backdrop-filter: blur(4px);
+  /* Yumshoqlik effekti */
+  color: #1e3a8a;
+}
+
+
+.two-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.two-columns .left,
+.two-columns .right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.feedback-contact h2 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1rem;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+  color: #374151;
+}
+
+@media (max-width: 768px) {
+  .two-columns {
+    flex-direction: column;
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.contact-form button {
+  padding: 0.8rem;
+  background: linear-gradient(to right, #4f46e5, #3b82f6);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(to right, #4338ca, #2563eb);
+}
+
+/* Dark Mode umumiy */
+.dark-mode {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+.dark-mode .hero,
+.dark-mode .about,
+.dark-mode .testimonial-card,
+.dark-mode .contact-form,
+.dark-mode .rate-us,
+
+.dark-mode footer {
+  background-color: rgba(18, 24, 38, 0.7);
+  /* 0.7 bu shaffoflik */
+  color: #e2e8f0;
+}
+
+.dark-mode .testimonial-card {
+  border: 1px solid #334155;
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .contact-form input,
+.dark-mode .contact-form textarea {
+  background-color: rgba(18, 24, 38, 0.7);
+  /* Yengil qora, rasm ko‘rinadi */
+  color: #f1f5f9;
+  border: 1px solid rgba(18, 24, 38, 0.7);
+  /* Yengil qora, rasm ko‘rinadi */
+}
+
+.dark-mode .feedback-contact {
+  background-color: rgba(18, 24, 38, 0.7);
+  /* Yengil qora, rasm ko‘rinadi */
+  color: #f3f4f6;
+}
+
+
+.dark-mode .contact-form input::placeholder,
+.dark-mode .contact-form textarea::placeholder {
+  color: #cbd5e1;
+}
+
+.dark-mode .contact-form button,
+.dark-mode .rate-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.dark-mode .contact-form button:hover,
+.dark-mode .rate-btn:hover {
+  background-color: #2563eb;
+}
+
+.dark-mode .stars span {
+  color: #64748b;
+}
+
+.dark-mode .stars span.selected,
+.dark-mode .stars span.hovered {
+  color: #fbbf24;
+}
+
+.dark-mode .feedback-contact {
+  background-color: rgba(18, 24, 38, 0.7);
+  /* Yengil qora, rasm ko‘rinadi */
+  color: #f3f4f6;
+}
+
+.dark-mode .testimonial-card {
+  background-color: #374151;
+  color: #f3f4f6;
+  border: 1px solid #4b5563;
+}
+
+.dark-mode .contact-form input,
+.dark-mode .contact-form textarea {
+  background-color: #374151;
+  color: #f3f4f6;
+  border: 1px solid #4b5563;
+}
+
+.dark-mode .contact-form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
+
+.dark-mode .contact-form button:hover {
+  background-color: #1e40af;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.product-card {
+  width: 280px;
+  /* yoki kerakli kenglik */
+  height: 380px;
+  /* bir xil balandlik */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  /* rasm uchun belgilangan balandlik */
+  object-fit: cover;
+  /* rasmni konteynerga to‘liq sig‘diradi, nisbati saqlanadi, keraksiz qismlar kesiladi */
+  border-bottom: 1px solid #eee;
+}
+
+.product-info {
+  padding: 15px;
+  flex: 1;
+  /* qolgan joyni egallaydi */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card {
+  width: 280px;
+  height: 380px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  /* rasm konteyneri balandligi */
+  object-fit: cover;
+  /* rasmni kesib, to‘liq joylashtiradi */
+  display: block;
+  /* rasm tagidagi bo‘shliqni olib tashlaydi */
+}
+
+.product-info {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card {
+  width: 280px;
+  height: 380px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+
+/* Hamburger tugma */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.hamburger .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+/* --- Mobil va Planshet uchun --- */
+@media (max-width: 900px) {
+
+  /* Hamburgerni ko‘rsatamiz */
+  .hamburger {
+    display: flex;
+  }
+
+  /* Nav linklarni yashiramiz */
+  .nav-links {
+    position: fixed;
+    top: 60px;
+    /* navbar balandligi */
+    right: -250px;
+    /* boshlang‘ichda yashirin */
+    width: 200px;
+    height: calc(100% - 60px);
+    background-color: #182848;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.3);
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+
+  /* Nav linklar ochiq holatda */
+  .nav-links.active {
+    right: 0;
+  }
+}
+
+.hamburger {
+  display: none;
+  /* Desktopda yashir */
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 0;
+  z-index: 1100;
+  /* eng oldinda turishi uchun */
+  position: relative;
+  width: 30px;
+  height: 25px;
+}
+
+.hamburger .bar {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  display: block;
+}
+
+/* Mobil va planshet uchun */
+@media (max-width: 900px) {
+  .hamburger {
+    display: flex;
+  }
+}
+
+.nav-links {
+  display: flex;
+  /* Desktop uchun */
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  transition: right 0.3s ease;
+  position: static;
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    flex-direction: column;
+    position: fixed;
+    top: 60px;
+    /* navbar balandligi */
+    right: -250px;
+    /* yashirilgan holat */
+    width: 200px;
+    height: calc(100% - 60px);
+    background-color: #182848;
+    padding: 20px;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+}
+
+.logo {
+  cursor: pointer;
+}
+
+a.logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+#typed-text {
+  font-size: 3rem; /* katta shrift */
+  font-weight: 700;
+  color: white;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.4); /* ozgina soya */
+}
+
+@media (max-width: 600px) {
+  #typed-text {
+    font-size: 2rem;
+  }
+}
